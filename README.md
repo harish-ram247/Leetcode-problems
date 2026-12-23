@@ -33,3 +33,15 @@ To strengthen problem-solving skills, understand DSA concepts.
 **150 problems. Consistent practice. Continuous improvement.**
 
 - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0027-remove-element](https://github.com/harish-ram247/Leetcode-problems/tree/master/0027-remove-element) |
+## Two Pointers
+|  |
+| ------- |
+| [0027-remove-element](https://github.com/harish-ram247/Leetcode-problems/tree/master/0027-remove-element) |
+<!---LeetCode Topics End-->
