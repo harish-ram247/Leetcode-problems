@@ -40,8 +40,22 @@ To strengthen problem-solving skills, understand DSA concepts.
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/harish-ram247/Leetcode-problems/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/harish-ram247/Leetcode-problems/tree/master/0042-trapping-rain-water) |
 ## Two Pointers
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/harish-ram247/Leetcode-problems/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/harish-ram247/Leetcode-problems/tree/master/0042-trapping-rain-water) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/harish-ram247/Leetcode-problems/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/harish-ram247/Leetcode-problems/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/harish-ram247/Leetcode-problems/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
