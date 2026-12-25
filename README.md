@@ -61,13 +61,16 @@ To strengthen problem-solving skills, understand DSA concepts.
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/harish-ram247/Leetcode-problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/harish-ram247/Leetcode-problems/tree/master/0013-roman-to-integer) |
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/harish-ram247/Leetcode-problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/harish-ram247/Leetcode-problems/tree/master/0013-roman-to-integer) |
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/harish-ram247/Leetcode-problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/harish-ram247/Leetcode-problems/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
