@@ -1,6 +1,6 @@
-# LeetCode 150 – Java Solutions
+# LeetCode – Java Solutions
 
-My solutions to the **LeetCode Top Interview 150** study plan, implemented in Java.
+
 
 ## Topics
 
@@ -30,7 +30,6 @@ Java
 ## Goal
 To strengthen problem-solving skills, understand DSA concepts.
 
-**150 problems. Consistent practice. Continuous improvement.**
 
 - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 
