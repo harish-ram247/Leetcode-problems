@@ -3,29 +3,17 @@ class Solution {
         if(numRows == 1 || numRows >= s.length()){
             return s;
         }
-        StringBuilder[] rows = new StringBuilder[numRows];
-
-        for(int index = 0; index<numRows; index++){
-            rows[index] = new StringBuilder();
-        }
-        int currentRow = 0;
-        int direction = 1;
-
-        for(int index = 0; index < s.length(); index++){
-            rows[currentRow].append(s.charAt(index));
-            if(currentRow == 0){
-                direction = 1;
+        StringBuilder result = new StringBuilder();
+        int cycleLength = 2 * numRows - 2;
+        for(int row = 0; row <numRows; row ++){
+            for(int index = row; index < s.length(); index += cycleLength){
+                result.append(s.charAt(index));
+                int diagonalIndex = index + cycleLength - 2 * row;
+                if(row != 0 && row != numRows-1 && diagonalIndex < s.length()){
+                    result.append(s.charAt(diagonalIndex));
+                }
             }
-            else if(currentRow == numRows - 1){
-                direction = -1;
-            }
-            currentRow += direction;
         }
-        StringBuilder ans = new StringBuilder();
-        for(int index = 0; index < numRows; index ++){
-            ans.append(rows[index]);
-        }
-        return ans.toString();
-
+        return result.toString();
     }
 }
