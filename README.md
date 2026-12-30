@@ -73,6 +73,7 @@ To strengthen problem-solving skills, understand DSA concepts.
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/harish-ram247/Leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/harish-ram247/Leetcode-problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/harish-ram247/Leetcode-problems/tree/master/0013-roman-to-integer) |
 ## Math
@@ -83,6 +84,7 @@ To strengthen problem-solving skills, understand DSA concepts.
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/harish-ram247/Leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/harish-ram247/Leetcode-problems/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/harish-ram247/Leetcode-problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/harish-ram247/Leetcode-problems/tree/master/0013-roman-to-integer) |
@@ -128,6 +130,7 @@ To strengthen problem-solving skills, understand DSA concepts.
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/harish-ram247/Leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/harish-ram247/Leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
 ## Prefix Sum
 |  |
