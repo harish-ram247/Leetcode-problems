@@ -42,6 +42,7 @@ To strengthen problem-solving skills, understand DSA concepts.
 | [0014-longest-common-prefix](https://github.com/harish-ram247/Leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/harish-ram247/Leetcode-problems/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/harish-ram247/Leetcode-problems/tree/master/0027-remove-element) |
+| [0036-valid-sudoku](https://github.com/harish-ram247/Leetcode-problems/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/harish-ram247/Leetcode-problems/tree/master/0042-trapping-rain-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/harish-ram247/Leetcode-problems/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harish-ram247/Leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -79,6 +80,7 @@ To strengthen problem-solving skills, understand DSA concepts.
 | [0012-integer-to-roman](https://github.com/harish-ram247/Leetcode-problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/harish-ram247/Leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/harish-ram247/Leetcode-problems/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0036-valid-sudoku](https://github.com/harish-ram247/Leetcode-problems/tree/master/0036-valid-sudoku) |
 | [0076-minimum-window-substring](https://github.com/harish-ram247/Leetcode-problems/tree/master/0076-minimum-window-substring) |
 ## Math
 |  |
@@ -144,4 +146,8 @@ To strengthen problem-solving skills, understand DSA concepts.
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/harish-ram247/Leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/harish-ram247/Leetcode-problems/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
