@@ -46,6 +46,7 @@ To strengthen problem-solving skills, understand DSA concepts.
 | [0042-trapping-rain-water](https://github.com/harish-ram247/Leetcode-problems/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/harish-ram247/Leetcode-problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/harish-ram247/Leetcode-problems/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/harish-ram247/Leetcode-problems/tree/master/0073-set-matrix-zeroes) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/harish-ram247/Leetcode-problems/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harish-ram247/Leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/harish-ram247/Leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
@@ -83,6 +84,7 @@ To strengthen problem-solving skills, understand DSA concepts.
 | [0013-roman-to-integer](https://github.com/harish-ram247/Leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/harish-ram247/Leetcode-problems/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/harish-ram247/Leetcode-problems/tree/master/0036-valid-sudoku) |
+| [0073-set-matrix-zeroes](https://github.com/harish-ram247/Leetcode-problems/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/harish-ram247/Leetcode-problems/tree/master/0076-minimum-window-substring) |
 ## Math
 |  |
@@ -155,6 +157,7 @@ To strengthen problem-solving skills, understand DSA concepts.
 | [0036-valid-sudoku](https://github.com/harish-ram247/Leetcode-problems/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/harish-ram247/Leetcode-problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/harish-ram247/Leetcode-problems/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/harish-ram247/Leetcode-problems/tree/master/0073-set-matrix-zeroes) |
 ## Simulation
 |  |
 | ------- |
