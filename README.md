@@ -50,6 +50,7 @@ To strengthen problem-solving skills, understand DSA concepts.
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/harish-ram247/Leetcode-problems/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harish-ram247/Leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/harish-ram247/Leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0289-game-of-life](https://github.com/harish-ram247/Leetcode-problems/tree/master/0289-game-of-life) |
 ## Two Pointers
 |  |
 | ------- |
@@ -158,8 +159,10 @@ To strengthen problem-solving skills, understand DSA concepts.
 | [0048-rotate-image](https://github.com/harish-ram247/Leetcode-problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/harish-ram247/Leetcode-problems/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/harish-ram247/Leetcode-problems/tree/master/0073-set-matrix-zeroes) |
+| [0289-game-of-life](https://github.com/harish-ram247/Leetcode-problems/tree/master/0289-game-of-life) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/harish-ram247/Leetcode-problems/tree/master/0054-spiral-matrix) |
+| [0289-game-of-life](https://github.com/harish-ram247/Leetcode-problems/tree/master/0289-game-of-life) |
 <!---LeetCode Topics End-->
